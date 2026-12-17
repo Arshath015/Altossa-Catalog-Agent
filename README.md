@@ -441,7 +441,7 @@ trusting live query results against freshly regenerated data.
 
 
 ---
-**Last updated:** 2026-12-16
+**Last updated:** 2026-12-17
 
 
 ## Requirements
